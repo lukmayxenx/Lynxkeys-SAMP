@@ -1,6 +1,19 @@
 # LynxKeys
 ปลั๊กอินสำหรับเซิร์ฟเวอร์ SA-MP ที่เพิ่มความสามารถในการทำงานกับปุ่มทั้งหมดบนคีย์บอร์ด
 
+![LynxKeys](https://img.shields.io/badge/LynxKeys-v4.0-ff69b4)
+![SA-MP](https://img.shields.io/badge/SA--MP-plugin-orange)
+![C++](https://img.shields.io/badge/C++-17-00599C?logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-3.11+-064F8C?logo=cmake&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-00AAFF)
+
+![Stars](https://img.shields.io/github/stars/lukmayxenx/Lynxkeys-SAMP?style=flat&color=yellow)
+![Forks](https://img.shields.io/github/forks/lukmayxenx/Lynxkeys-SAMP?color=blue)
+![Issues](https://img.shields.io/github/issues/lukmayxenx/Lynxkeys-SAMP?color=red)
+![Last commit](https://img.shields.io/github/last-commit/lukmayxenx/Lynxkeys-SAMP?color=purple)
+![License](https://img.shields.io/github/license/lukmayxenx/Lynxkeys-SAMP?color=green)
+
+
 เอ็งสามารถดักจับปุ่มใดก็ได้ผ่าน callback ตามตัวอย่างนี้:
 ```pawn
 #include <lynxkeys>
@@ -31,23 +44,14 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 ```
 
-# ผู้ร่วมพัฒนา-แก้ไข
+<h1 align="center">ผู้ร่วมพัฒนา-แก้ไข</h1>
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/lukmayxenx">
-        <img src="https://github.com/lukmayxenx.png" width="100" alt="lukmayxenx"/><br/>
-        <b>Mayz IDEA</b><br/>
-        <sub>github.com/lukmayxenx</sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/bxnzx">
-        <img src="https://github.com/bxnzx.png" width="100" alt="bxnzx"/><br/>
-        <b>Benz IDEA</b><br/>
-        <sub>github.com/bxnzx</sub>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/lukmayxenx">
+    <img src="https://wsrv.nl/?url=https://github.com/lukmayxenx.png&w=100&h=100&fit=cover&mask=circle" width="100" alt="lukmayxenx"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/bxnzx">
+    <img src="https://wsrv.nl/?url=https://github.com/bxnzx.png&w=100&h=100&fit=cover&mask=circle" width="100" alt="bxnzx"/>
+  </a>
+</p>
