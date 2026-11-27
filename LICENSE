@@ -1,9 +1,21 @@
-สัญญาอนุญาต MIT (MIT License)
+MIT License
 
-ลิขสิทธิ์ (c) 2025 routefleeder
+Copyright (c) 2026 Lxkmay
 
-ขอให้สิทธิ์แก่บุคคลใดก็ตามที่ได้รับสำเนาซอฟต์แวร์นี้และไฟล์เอกสารที่เกี่ยวข้อง ("ซอฟต์แวร์") โดยไม่คิดค่าตอบแทน ในการใช้งานซอฟต์แวร์โดยไม่มีข้อจำกัด รวมถึงแต่ไม่จำกัดเพียงสิทธิ์ในการใช้ คัดลอก แก้ไข รวม เผยแพร่ แจกจ่าย อนุญาตช่วง และ/หรือขายสำเนาของซอฟต์แวร์ และอนุญาตให้บุคคลที่ได้รับซอฟต์แวร์ไปทำเช่นเดียวกันได้ ภายใต้เงื่อนไขดังต่อไปนี้:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-ต้องคงข้อความลิขสิทธิ์ข้างต้นและข้อความอนุญาตนี้ไว้ในสำเนาทั้งหมดหรือส่วนสำคัญของซอฟต์แวร์
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-ซอฟต์แวร์นี้ให้ไว้ "ตามสภาพที่เป็นอยู่" โดยไม่มีการรับประกันใด ๆ ทั้งสิ้น ไม่ว่าโดยชัดแจ้งหรือโดยนัย รวมถึงแต่ไม่จำกัดเพียงการรับประกันความสามารถในเชิงพาณิชย์ ความเหมาะสมสำหรับวัตถุประสงค์เฉพาะ และการไม่ละเมิดสิทธิ์ ไม่ว่ากรณีใด ผู้เขียนหรือผู้ถือลิขสิทธิ์จะไม่ต้องรับผิดชอบต่อข้อเรียกร้อง ความเสียหาย หรือความรับผิดอื่นใด ไม่ว่าจะเกิดจากสัญญา การละเมิด หรือเหตุอื่นใด อันเกิดจาก เกี่ยวเนื่องกับ หรือในส่วนที่เกี่ยวข้องกับซอฟต์แวร์ หรือการใช้งานหรือการดำเนินการอื่นใดเกี่ยวกับซอฟต์แวร์
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
