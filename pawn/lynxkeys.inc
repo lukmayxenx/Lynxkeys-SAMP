@@ -1,3 +1,5 @@
+// รายชื่อ defined ทั้งหมดอยู่ในนี้
+
 #if defined _lynxkeys_included
 	#endinput
 #endif
