@@ -23,12 +23,12 @@ public OnPlayerPressKey(playerid, key, lastkey)
   if(key == LNX_J || key == LNX_LSHIFT) // สำหรับการกดปุ่มเดี่ยว
   {
     new keyCode[144];
-    format(keyCode, sizeof(keyCode), "You just pressed J or Left Shift key! Key code: %d", key);
+    format(keyCode, sizeof(keyCode), "คุณเพิ่งกดปุ่ม J หรือปุ่ม Left Shift! ปุ่ม: %d", key);
     SendClientMessage(playerid, -1, keyCode);
   }
   else if(key == LNX_W && lastkey == LNX_LSHIFT) // สำหรับการกดปุ่มผสม
   {
-    SendClientMessage(playerid, -1, "Shift + W combination detected!");
+    SendClientMessage(playerid, -1, "ตรวจพบการกดปุ่ม Shift + W พร้อมกัน!");
   }
 
   return 1;
